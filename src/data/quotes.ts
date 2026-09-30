@@ -52,4 +52,10 @@ export const quotes: Quote[] = [
     role: 'Former colleague at diconium, now Director Marketing and Product',
     context: ['home', 'cxo'],
   },
+  {
+    text: 'Jonas is a thoughtful engineering leader who puts people first. He has real technical depth and a sharp product sense. When he’s deciding something that matters, he takes the time to hear people out and dig past the easy answer. I learned a lot from his leadership. I’d work with him again in a heartbeat.',
+    author: 'Subodh D.',
+    role: 'Engineering Manager',
+    context: ['leadership', 'engineering'],
+  },
 ];

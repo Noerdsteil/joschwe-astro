@@ -6,7 +6,7 @@ export const site = {
   name: 'Jonas Schweizer',
   title: 'Jonas Schweizer — Software Engineer, Ex-CTO & Co-Founder',
   description:
-    'Jonas Schweizer — senior software engineer, ex-CTO and co-founder. Twenty years from code to C-level and back. Web apps, prototyping, CxO sparring and mentoring.',
+    'Jonas Schweizer — senior software engineer, ex-CTO and co-founder. Fifteen years from code to C-level and back. Web apps, prototyping, CxO sparring and mentoring.',
   url: 'https://www.schweizer-jonas.de',
   // TODO(content): confirm final contact email and social URLs
   email: 'webmaster@schweizer-jonas.de',
