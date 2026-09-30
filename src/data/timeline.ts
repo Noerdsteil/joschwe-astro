@@ -16,7 +16,7 @@ export const timeline: TimelineEntry[] = [
     ],
   },
   {
-    period: '2021 — 2025',
+    period: '2022 — 2025',
     title: 'Co-Founder',
     org: 'Laserhub',
     highlights: [
@@ -24,7 +24,7 @@ export const timeline: TimelineEntry[] = [
     ],
   },
   {
-    period: '2017 — 2021',
+    period: '2017 — 2022',
     title: 'Co-Founder & CTO',
     org: 'Laserhub',
     highlights: [
