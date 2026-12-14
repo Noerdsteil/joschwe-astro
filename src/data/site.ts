@@ -12,7 +12,6 @@ export const site = {
   email: 'webmaster@schweizer-jonas.de',
   linkedin: 'https://www.linkedin.com/in/jonasschweizer/',
   github: 'https://github.com/Noerdsteil',
-  cvUrl: '/cv-jonas-schweizer.pdf',
 } as const;
 
 export interface NavItem {
