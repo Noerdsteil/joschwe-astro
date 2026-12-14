@@ -7,10 +7,20 @@ export interface TimelineEntry {
 
 export const timeline: TimelineEntry[] = [
   {
-    period: '2025 — today',
-    title: 'Senior Software Engineer',
-    org: 'rhome',
+    period: 'Nov 2026 — today',
+    title: 'Senior Digital Process Manager',
+    org: 'Börse Stuttgart',
     highlights: [
+      'AI-first process automation',
+      'Full-stack development with PHP/Laravel, React, Postgres and AWS',
+    ],
+  },
+  {
+    period: 'May 2025 — Oct 2026',
+    title: 'Senior Software Engineer',
+    org: 'rhome (acquired by Workflex)',
+    highlights: [
+      'Full-stack development with Python, Vue and Postgres',
       'Sustainably growing tech, team and processes while scaling rhome’s business',
       'Taking rhome to the next level in processes, compliance & security, and culture',
     ],

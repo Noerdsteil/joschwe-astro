@@ -15,6 +15,7 @@ import { timeline } from '../data/timeline';
           {entry.title}
           {entry.org && <span class="text-muted"> · {entry.org}</span>}
         </h3>
+        {entry.highlights.length > 0 && (
         <ul class="mt-2 space-y-1 text-sm leading-relaxed text-muted">
           {entry.highlights.map((h) => (
             <li class="flex gap-2">
@@ -25,6 +26,7 @@ import { timeline } from '../data/timeline';
             </li>
           ))}
         </ul>
+        )}
       </li>
     ))
   }
